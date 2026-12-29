@@ -1,0 +1,23 @@
+[Unit]
+Description=Gesto productivity workspace
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/gesto
+Environment=NODE_ENV=production
+EnvironmentFile=/opt/gesto/.env.production
+ExecStart=/usr/bin/node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 3000
+Restart=always
+RestartSec=5
+User=gesto
+Group=gesto
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/lib/gesto /opt/gesto/data
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

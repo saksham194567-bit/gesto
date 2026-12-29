@@ -1,0 +1,43 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# testing
+/coverage
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache
+/.e2e-data
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local data and backups (SQLite database, uploads, SQL snapshots)
+/data/
+/backups/
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (keep .env.example committed)
+.env*
+!.env.example
+
+# vercel
+.vercel
